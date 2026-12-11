@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; font-src 'self' https://fonts.gstatic.com; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:;">
+  <meta name="description" content="Servicios de la Clínica Veterinaria ConSentidos: consulta, vacunación, desparasitación y cirugía.">
+  <meta name="author" content="Luis Gerardo Barragan Vasquez">
+  <title>Servicios | Clínica Veterinaria ConSentidos</title>
+  <link rel="stylesheet" href="assets/css/consentidos.css">
+  <!-- Tema visual (Módulo III, Práctica 1): va DESPUÉS de la hoja del sitio -->
+  <link rel="stylesheet" href="assets/css/tema.css">
+  <!-- Maquetación (Módulo III, Práctica 2): va DESPUÉS del tema -->
+  <link rel="stylesheet" href="assets/css/maquetacion.css">
+  <!-- Diseño adaptable (Módulo III, Práctica 3): va DESPUÉS de la maquetación -->
+  <link rel="stylesheet" href="assets/css/adaptable.css">
+</head>
+<body id="inicio">
+  <a href="#contenido">Saltar al contenido</a>
+
+  <header>
+    <img src="assets/img/logo-consentidos.svg" alt="Logotipo de la clínica: una huella con un corazón" width="56" height="56">
+    <hgroup>
+      <h1>Nuestros servicios</h1>
+      <p>Clínica Veterinaria ConSentidos</p>
+    </hgroup>
+    <p>Luis Gerardo Barragan Vasquez<br>4GS121-01</p>
+    <!-- Acceso de urgencias (Módulo III, Práctica 2): siempre visible -->
+    <a class="urgencias" href="tel:+50799800000">Urgencias 24 h</a>
+  </header>
+
+<nav aria-label="Navegación del sitio">
+  <h2>El sitio</h2>
+  <ul>
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="componentes.html">Guía de componentes</a></li>
+    <li><a href="tarifas.html">Tarifas</a></li>
+    <li><a href="cita.html">Reservar cita</a></li>
+    <li><a href="galeria.html">Galería</a></li>
+    <li><a href="paginas/test.html">Página de prueba</a></li>
+  </ul>
+</nav>
+
+  <main id="contenido">
+    <section id="atencion">
+      <h2>Atención clínica</h2>
+
+      <!-- Práctica 3: cada servicio es una tarjeta; servicios es la cuadrícula -->
+      <div class="servicios">
+        <article class="servicio">
+          <h3>Consulta general</h3>
+          <img class="miniatura" src="assets/img/servicios/consulta.jpg" alt=""
+               width="1200" height="700">
+          <p>Atendemos perros y gatos de todas las edades. La consulta general es el punto de partida de cualquier tratamiento: en ella revisamos peso, temperatura, dentadura, piel y estado general, y decidimos contigo los pasos siguientes.</p>
+        </article>
+
+        <article class="servicio">
+          <h3>Vacunación</h3>
+          <img class="miniatura" src="assets/img/servicios/vacunacion.jpg" alt=""
+               width="600" height="900">
+          <p>La vacuna antirrábica es <strong>obligatoria</strong> cada año. El resto del plan depende de la edad y de si la mascota sale a la calle. Si llegas con retraso de más de un mes, el plan <em>sí</em> se reinicia: no es un trámite, es lo que hace que la vacuna proteja.</p>

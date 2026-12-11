@@ -1,0 +1,9 @@
+{
+  "clinica": "Clínica Veterinaria ConSentidos",
+  "actualizado": "2026-12-10",
+  "moneda": "B/.",
+  "servicios": [
+    {"codigo": "CON-01", "nombre": "Consulta general", "categoria": "consulta", "precioPerro": 25, "precioGato": 22, "duracionMin": 30},
+    {"codigo": "CON-02", "nombre": "Consulta de urgencia", "categoria": "consulta", "precioPerro": 40, "precioGato": 36, "duracionMin": 30}
+  ]
+}

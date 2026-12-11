@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; font-src 'self' https://fonts.gstatic.com; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:;">
+  <meta name="description" content="Servicios de la Clínica Veterinaria ConSentidos: consulta, vacunación, desparasitación y cirugía.">
+  <meta name="author" content="Luis Gerardo Barragan Vasquez">
+  <title>Servicios | Clínica Veterinaria ConSentidos</title>
+  <link rel="stylesheet" href="assets/css/consentidos.css">
+  <!-- Tema visual (Módulo III, Práctica 1): va DESPUÉS de la hoja del sitio -->
+  <link rel="stylesheet" href="assets/css/tema.css">
+  <!-- Maquetación (Módulo III, Práctica 2): va DESPUÉS del tema -->
+  <link rel="stylesheet" href="assets/css/maquetacion.css">
+  <!-- Diseño adaptable (Módulo III, Práctica 3): va DESPUÉS de la maquetación -->
+  <link rel="stylesheet" href="assets/css/adaptable.css">
+</head>
+<body id="servicios">
+  <a href="#contenido">Saltar al contenido</a>
+
+  <header>
+    <img src="assets/img/logo-consentidos.svg" alt="Logotipo de la clínica: una huella con un corazón" width="56" height="56">
+    <hgroup>
+      <h1>Nuestros servicios</h1>
+      <p>Clínica Veterinaria ConSentidos</p>
+    </hgroup>
+    <p>Luis Gerardo Barragan Vasquez<br>4GS121-01</p>
+    <!-- Acceso de urgencias (Módulo III, Práctica 2): siempre visible -->
+    <a class="urgencias" href="tel:+50799800000">Urgencias 24 h</a>
+  </header>
+
+<nav aria-label="Navegación del sitio">
+  <h2>El sitio</h2>
+  <ul>
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="servicios.html">Servicios</a></li>
+    <li><a href="componentes.html">Guía de componentes</a></li>
+    <li><a href="tarifas.html">Tarifas</a></li>
+    <li><a href="cita.html">Reservar cita</a></li>
+    <li><a href="galeria.html">Galería</a></li>
+    <li><a href="paginas/test.html">Página de prueba</a></li>
+  </ul>
+</nav>
+
+  <main id="contenido">
+    <section id="atencion">
+      <h2>Atención clínica</h2>
+
+      <!-- Práctica 3: cada servicio es una tarjeta; servicios es la cuadrícula -->
+      <div class="servicios">
+        <article class="servicio">
+          <h3>Consulta general</h3>
+          <img class="miniatura" src="assets/img/servicios/consulta.jpg" alt=""
+               width="1200" height="700">
+          <p>Atendemos perros y gatos de todas las edades. La consulta general es el punto de partida de cualquier tratamiento: en ella revisamos peso, temperatura, dentadura, piel y estado general, y decidimos contigo los pasos siguientes.</p>
+        </article>
+
+        <article class="servicio">
+          <h3>Vacunación</h3>
+          <img class="miniatura" src="assets/img/servicios/vacunacion.jpg" alt=""
+               width="600" height="900">
+          <p>La vacuna antirrábica es <strong>obligatoria</strong> cada año. El resto del plan depende de la edad y de si la mascota sale a la calle. Si llegas con retraso de más de un mes, el plan <em>sí</em> se reinicia: no es un trámite, es lo que hace que la vacuna proteja.</p>
+        </article>
+
+        <article class="servicio">
+          <h3>Desparasitación</h3>
+          <img class="miniatura" src="assets/img/servicios/desparasitacion.jpg" alt=""
+               width="800" height="800">
+          <p>Cada tres meses en animales que salen al patio o a la calle; cada seis en los que viven dentro. La dosis se calcula por peso, así que la pesamos en cada visita.</p>
+        </article>
+
+        <article class="servicio">
+          <h3>Cirugía programada</h3>
+          <img class="miniatura" src="assets/img/servicios/cirugia.jpg" alt=""
+               width="1500" height="600">
+          <p>Esterilizaciones y procedimientos menores, con cita previa. Requiere ayuno: el día anterior te enviamos las indicaciones completas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="incluye">
+      <h2>Qué incluye cada consulta</h2>
+      <ol>
+        <li>Registro en recepción y revisión del carné.</li>
+        <li>
+          Triaje
+          <ol type="a">
+            <li>Peso en báscula.</li>
+            <li>Temperatura.</li>
+          </ol>
+        </li>
+        <li>Consulta con el veterinario.</li>
+        <li>Indicaciones por escrito y próxima cita.</li>
+      </ol>
+
+      <p>Y puedes pedir, sin costo adicional:</p>
+      <ul>
+        <li>Consejos sobre alimentación.</li>
+        <li>Revisión rápida entre citas.</li>
+        <li>Certificado de salud para viajes.</li>
+      </ul>
+    </section>
+
+    <section id="glosario">
+      <h2>Glosario</h2>
+      <dl>
+        <dt>Desparasitación</dt>
+        <dd>Tratamiento que elimina parásitos internos o externos.</dd>
+        <dt>Esterilización</dt>
+        <dd>
+          Cirugía que impide la reproducción. Reduce el riesgo de algunos
+          tumores y las peleas por territorio.
+        </dd>
+        <dt>Microchip</dt>
+        <dd>Dispositivo del tamaño de un grano de arroz, con un código que identifica a la mascota si se pierde.</dd>
+        <dt>Plan de vacunación</dt>
+        <dd>
+          Calendario de vacunas según la edad y el estilo de vida de la
+          mascota. Se registra en su carné.
+        </dd>
+        <dt>Refuerzo</dt>
+        <dd>
+          Dosis que se repite para mantener la protección de una vacuna
+          aplicada antes.
+        </dd>
+        <dt>Triaje</dt>
+        <dd>Revisión inicial que determina la urgencia de la atención.</dd>
+      </dl>
+    </section>
+
+    <section id="cita">
+      <h2>Por qué insistimos con la vacuna antirrábica</h2>
+      <figure class="figura-flotante">
+        <img src="assets/img/servicios/jornada-rabia.jpg"
+             alt="Perro de pelaje café sentado, listo para su vacuna"
+             width="720" height="960">
+        <figcaption>Una dosis al año protege a tu mascota y a tu familia.</figcaption>
+      </figure>
+      <blockquote cite="https://www.who.int/es/news-room/fact-sheets/detail/rabies">
+        <p>La rabia es una enfermedad prevenible mediante vacunación.</p>
+        <footer>
+          Organización Mundial de la Salud,
+          <cite>Nota descriptiva sobre la rabia</cite>
+        </footer>
+      </blockquote>
+      <p>Como recuerda la OMS, <q>la vacunación de los perros es la medida más eficaz</q> para evitar los casos humanos.</p>
+    </section>
+
+    <!-- Módulo IV, Práctica 1: enlace a la página calculada con JavaScript -->
+    <p><a href="presupuesto.html">Calcula el presupuesto de un plan de vacunación</a></p>
+  </main>
+
+  <aside>
+    <h2>Horario de atención</h2>
+    <p>Lunes a viernes de 8:00 a. m. a 6:00 p. m.<br>
+    Sábados de 8:00 a. m. a 12:00 m.<br>
+    Urgencias: las 24 horas por teléfono.</p>
+  </aside>
+
+  <footer>
+    <p><small>© 2026 Clínica Veterinaria ConSentidos · Práctica de Desarrollo de Software V, UTP Centro Regional de Veraguas</small></p>
+  </footer>
+</body>
+</html>
